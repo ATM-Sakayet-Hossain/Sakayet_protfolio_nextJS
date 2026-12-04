@@ -91,7 +91,7 @@ const Aboutme = () => {
                 </div>
                 <div className="mt-12 flex items-center gap-25">
                   <Link
-                    href="/ATM Sakayet Hossain Resume.pdf"
+                    href="/-ATM Sakayet Hossain Resume.pdf"
                     download="Full Stack Developer (ATM Sakayet Hossain Resume).pdf"
                     className="bg-green text-white font-poppins px-10 py-2 rounded-2xl cursor-pointer"
                   >
@@ -99,12 +99,20 @@ const Aboutme = () => {
                   </Link>
                   <div className="flex gap-3">
                     <Link
-                      href="https://www.facebook.com/ATMSakayetHossain"
+                      href="https://www.facebook.com/profile.php?id=61591107956008"
                       target="_blank"
                       rel="noopener noreferrer"
                     >
                       <FaFacebookSquare className="text-white text-2xl hover:scale-[1.1] duration-[.3s]" />
                     </Link>
+                  {/* <div className="flex gap-3">
+                    <Link
+                      href="https://www.facebook.com/ATMSakayetHossain"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <FaFacebookSquare className="text-white text-2xl hover:scale-[1.1] duration-[.3s]" />
+                    </Link> */}
                     <Link
                       href="https://www.linkedin.com/in/atm-sakayet-hossain-348a9123b/"
                       target="_blank"
