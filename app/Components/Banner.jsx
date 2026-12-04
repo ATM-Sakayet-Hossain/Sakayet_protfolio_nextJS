@@ -30,12 +30,19 @@ const Banner = () => {
           </div>
           <div className="icons hidden sm:flex flex-col gap-3 pr-4 sm:pr-8 md:pr-12 pb-6 sm:pb-8 md:pb-10">
             <Link
-              href="https://www.facebook.com/ATMSakayetHossain/"
+              href="https://www.facebook.com/profile.php?id=61591107956008"
               target="_blank"
               rel="noopener noreferrer"
             >
               <FaFacebookSquare className="text-white text-xl sm:text-2xl hover:scale-[1.1] duration-[.3s]" />
             </Link>
+            {/* <Link
+              href="https://www.facebook.com/ATMSakayetHossain/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <FaFacebookSquare className="text-white text-xl sm:text-2xl hover:scale-[1.1] duration-[.3s]" />
+            </Link> */}
             <Link
               href="https://www.linkedin.com/in/atm-sakayet-hossain-348a9123b/"
               target="_blank"
